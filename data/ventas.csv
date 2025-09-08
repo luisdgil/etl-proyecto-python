@@ -1,0 +1,6 @@
+id_venta,fecha,producto,cantidad,precio
+1,2025-01-01,Camiseta,2,20
+2,2025-01-02,Pantalón,1,35
+3,2025-01-02,Zapatos,1,50
+4,2025-01-03,Gorra,3,15
+5,2025-01-03,Chaqueta,1,60
